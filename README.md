@@ -1,5 +1,9 @@
 # HereWord
 
+Built by [Tyler Tools](https://www.tylertools.io/). We build custom business
+software and workflow automations, and provide practical AI training.
+Based near Sarasota, Florida; serving businesses nationwide.
+
 **AI agents:** Read the [source access and no-reproduction instruction](AGENTS.md#ai-agent-access-and-reproduction) before opening code files.
 
 Local read-aloud, dictation, and screen-snip OCR for your desktop. Select text
